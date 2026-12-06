@@ -1,24 +1,48 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=500&size=28&pause=1000&color=00FFFF&background=00000000&center=true&vCenter=true&repeat=true&width=800&lines=If+you+want+to+overcome+the+whole+world,+overcome+yourself;By+Fyodor+Dostoyevsky" alt="Futuristic Quote Typing">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=chadlikouider&style=flat-square&color=FF1493" alt="Profile views">
-</p>
+# 人間.exe
 
-## 🚀 Cyber Stats
+<sub>Human, allegedly.</sub>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chadlikouider&show_icons=true&hide_border=true&hide=contribs,prs&count_private=true&theme=radical" alt="GitHub Stats">
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=chadlikouider&theme=radical&hide_border=true" alt="GitHub Streak">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chadlikouider&theme=radical&hide_border=true&layout=compact" alt="Top Languages">
-</p>
+</div>
 
-## 🔮 Neural Activity Grid
+```text
+$ whoami
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chadlikouider&bg_color=0D1117&color=00FFFF&line=FF1493&point=FFFFFF&area=true&hide_border=true&theme=tokyonight" alt="Contribution Graph">
-</p>
+Carbon-based computational anomaly.
+Interested in machines, atoms, kanji,
+and questions with no satisfactory answers.
+
+$ systemctl status brain
+
+● brain.service
+  Loaded:    unfortunately
+  Active:    overthinking
+  Memory:    42% useful information
+             58% obscure scientific facts
+  Uptime:    questionable
+```
+
+| Module | Status |
+| :--- | :--- |
+| 💻 Technology | Automating things that didn't need automation |
+| 🔬 Science | Poking reality with a stick |
+| 🇯🇵 日本語 | Collecting kanji like Pokémon |
+| 🧠 Philosophy | Encountering more questions than answers |
+| 🌌 Universe | Documentation not found |
+
+<div align="center">
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=chadlikouider&show_icons=true&hide_border=true&bg_color=00000000&title_color=7E9CD8&text_color=909090&icon_color=DCA561&custom_title=Evidence+of+Activity" height="165" />
+
+<br/>
+
+**我思う、ゆえにバグる。**
+
+<sub>I think, therefore I bug.</sub>
+
+</div>
