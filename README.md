@@ -37,7 +37,7 @@ $ systemctl status brain
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=chadlikouider&show_icons=true&hide_border=true&bg_color=00000000&title_color=7E9CD8&text_color=909090&icon_color=DCA561&custom_title=Evidence+of+Activity" height="165" />
+<img src="https://github-stats-extended.vercel.app/api?username=chadlikouider&show_icons=true&theme=dark&hide_border=true&custom_title=Evidence+of+Activity" alt="GitHub Stats" />
 
 <br/>
 
