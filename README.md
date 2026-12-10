@@ -35,12 +35,6 @@ $ systemctl status brain
 
 <div align="center">
 
-<br/>
-
-<img src="https://github-stats-extended.vercel.app/api?username=chadlikouider&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true&custom_title=Evidence+of+Activity" alt="GitHub Stats" />
-
-<br/>
-
 
 **我思う、ゆえにバグる。**
 
